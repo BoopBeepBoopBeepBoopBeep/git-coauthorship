@@ -1,10 +1,9 @@
 {
   "trees": {
-    "tests/": 982
+    "tests/": 915
   },
   "schema_version": 1,
   "baseline": {
-    "git_coauthorship/reauthor.py": 994,
-    "tests/test_reauthor.py": 515
+    "git_coauthorship/reauthor.py": 905
   }
 }
