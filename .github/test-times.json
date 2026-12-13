@@ -22,7 +22,8 @@
       ],
       "tests/test_reauthor.py": [
         103.17,
-        129.01
+        129.01,
+        71.67
       ]
     },
     "ubuntu-latest-py3.14": {
