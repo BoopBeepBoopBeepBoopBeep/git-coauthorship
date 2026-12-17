@@ -45,7 +45,8 @@
         0.39
       ],
       "tests/test_reauthor.py": [
-        55.78
+        55.78,
+        39.49
       ]
     },
     "ubuntu-latest-py3.15": {
